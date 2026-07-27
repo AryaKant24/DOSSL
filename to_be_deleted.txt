@@ -1,0 +1,5 @@
+This file is created for testing purposes
+1. Delete the file
+2. Commit the changes
+3. Revert back to the commit when the file was created 
+4. Use the hash of that previous commit
